@@ -25,8 +25,8 @@ A Python-based project that implements and benchmarks activation functions (ReLU
 
 ## Dependencies
 
-* `numpy`
-* `matplotlib`
+* `numpy`(library)
+* `matplotlib`(library)
 
 ## Results Summary
 
