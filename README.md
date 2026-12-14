@@ -30,7 +30,7 @@ A Python-based project that implements and benchmarks activation functions (ReLU
 
 ## Results Summary
 
-* **Activation Functions:** ReLU, Sigmoid, Tanh, and Leaky ReLU.
+* **Activation Functions:** ReLU, Sigmoid, Tanh, Leaky ReLU ,PreRelu and Linear activation functions.
 * **Visualization:** Individual activation curves and comparative graphs.
 * **Comparison:** Output behavior, activation ranges, and gradient characteristics.
 * **Outcome:** Provides a practical understanding of how different activation functions behave and why they are important in deep learning.
